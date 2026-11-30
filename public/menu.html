@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Основное меню и японская коллекция кафе «Прованс».">
+  <meta name="theme-color" content="#f8f4ed">
+  <link rel="icon" href="assets/images/favicon-v2.png" type="image/png" sizes="64x64">
+  <link rel="preload" href="assets/fonts/magnolia-script.woff" as="font" type="font/woff" crossorigin>
+  <link rel="preload" href="assets/fonts/cormorant-garamond-bold.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/yanone-kaffeesatz-bold.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/menu.css">
+  <script src="data/catalog.js" defer></script>
+  <script src="data/ordering.js" defer></script>
+  <script src="assets/js/menu.js" defer></script>
+  <title>Меню — Прованс</title>
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="wordmark" href="index.html">Прованс</a>
+      <nav class="menu-switch" aria-label="Меню ресторана">
+        <a href="menu.html" data-menu-link="main">Основное</a>
+        <a href="menu.html?menu=sushi" data-menu-link="sushi">Суши</a>
+      </nav>
+      <div class="cart-actions">
+        <button class="clear-cart" id="clear-cart" type="button" aria-label="Очистить корзину" hidden>Очистить</button>
+        <button class="cart-toggle" id="open-cart" type="button" aria-haspopup="dialog" disabled>
+          Корзина <span class="cart-count" id="cart-count" hidden>0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container" id="menu-start">
+    <div class="hero">
+      <div class="hero-copy">
+        <h1 id="menu-title">Основное меню</h1>
+        <a class="pdf-link" id="menu-pdf" href="menus/main.pdf">Меню в PDF <span aria-hidden="true">↗</span></a>
+      </div>
+      <img class="hero-art" id="menu-art" alt="" hidden>
+    </div>
+
+    <div class="menu-search" id="menu-search" hidden>
+      <label for="dish-search">Поиск блюд</label>
+      <input id="dish-search" type="search" placeholder="Название блюда" autocomplete="off" aria-controls="menu-sections">
+    </div>
+    <nav class="section-links" id="section-links" aria-label="Разделы меню"></nav>
+    <p id="menu-status" role="status">Загружаем меню…</p>
+    <p id="search-empty" class="search-empty" role="status" hidden>По этому запросу блюд нет.</p>
+    <noscript>
+      <p>Для выбора блюд включите JavaScript. Меню также доступны в PDF.</p>
+      <a href="menus/main.pdf">Основное меню</a> · <a href="menus/sushi.pdf">Суши</a>
+    </noscript>
+    <div id="menu-sections"></div>
+    <p class="visually-hidden" id="cart-announcement" role="status"></p>
+  </main>
+
+  <dialog class="cart-dialog" id="cart" aria-labelledby="cart-title">
+    <div class="cart-header">
+      <h2 id="cart-title">Корзина</h2>
+      <form method="dialog">
+        <button class="icon-button close-button" type="submit" aria-label="Закрыть корзину" autofocus>×</button>
+      </form>
+    </div>
+
+    <div class="cart-content" id="cart-content">
+      <p class="cart-empty" id="cart-empty">Добавьте блюда из любого меню.</p>
+      <ul class="cart-lines" id="cart-lines" aria-label="Состав корзины"></ul>
+
+      <div id="cart-details" hidden>
+        <div class="cart-total" aria-live="polite">
+          <span id="total-label">Итого за блюда</span>
+          <strong id="total-price"></strong>
+        </div>
+        <p class="help-text" id="minimum-note" hidden>Точную сумму назовём при звонке.</p>
+
+        <form class="checkout" id="checkout" method="post">
+          <fieldset>
+            <legend>Способ получения</legend>
+            <div class="choice-row">
+              <label><input type="radio" name="method" value="pickup" checked><span>Самовывоз</span></label>
+              <label><input type="radio" name="method" value="delivery"><span>Доставка</span></label>
+              <label><input type="radio" name="method" value="dine-in"><span>На месте</span></label>
+            </div>
+            <p class="help-text" id="delivery-note" hidden>Адрес и стоимость доставки уточнит сотрудник при звонке.</p>
+          </fieldset>
+
+          <fieldset>
+            <legend>Время получения</legend>
+            <div class="choice-row">
+              <label><input type="radio" name="timing" id="asap" value="asap" checked><span>Как можно скорее</span></label>
+              <label><input type="radio" name="timing" id="scheduled" value="scheduled"><span>Ко времени</span></label>
+            </div>
+            <label class="field slot-field" id="slot-field" hidden>
+              Желаемое время на сегодня
+              <select name="slot" id="slot" disabled></select>
+            </label>
+            <p class="help-text" id="time-note" role="status"></p>
+          </fieldset>
+
+          <div class="contact-fields">
+            <label class="field">
+              Имя
+              <input type="text" name="customerName" id="customer-name" autocomplete="name" maxlength="80" required>
+            </label>
+            <label class="field">
+              Телефон
+              <input type="tel" name="phone" id="phone" autocomplete="tel" placeholder="+7 900 000-00-00" maxlength="30" required>
+            </label>
+          </div>
+
+          <p class="help-text">Режим предпросмотра. Данные заявки видите только вы.</p>
+          <button class="primary-button" id="preview-order" type="submit" disabled>Посмотреть заявку</button>
+        </form>
+
+        <section class="order-preview" id="order-preview" aria-labelledby="preview-title" hidden>
+          <h3 id="preview-title" tabindex="-1">Предпросмотр заявки</h3>
+          <p class="preview-text" id="preview-text"></p>
+        </section>
+      </div>
+    </div>
+  </dialog>
+</body>
+</html>
