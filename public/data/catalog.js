@@ -4,7 +4,6 @@ const provenceCatalog = [
     "label": "Основное",
     "title": "Основное меню",
     "pdf": "menus/main.pdf",
-    "image": "assets/images/menu-lavender.webp",
     "sections": [
       {
         "id": "soups",
@@ -831,7 +830,6 @@ const provenceCatalog = [
     "label": "Суши",
     "title": "Японская коллекция",
     "pdf": "menus/sushi.pdf",
-    "image": "assets/images/menu-sakura.webp",
     "sections": [
       {
         "id": "sets",

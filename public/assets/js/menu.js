@@ -56,9 +56,6 @@ function renderMenu(menu) {
   document.title = menu.title + " — Прованс";
   document.getElementById("menu-title").textContent = menu.title;
   document.getElementById("menu-pdf").href = menu.pdf;
-  const art = document.getElementById("menu-art");
-  art.src = menu.image;
-  art.hidden = false;
 
   document.querySelectorAll("[data-menu-link]").forEach(link => {
     if (link.dataset.menuLink === menu.id) link.setAttribute("aria-current", "page");
