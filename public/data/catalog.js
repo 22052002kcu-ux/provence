@@ -112,7 +112,7 @@ const provenceCatalog = [
             "name": "Мимоза из лосося",
             "description": "Лосось, морковь, сыр, яйцо, майонез",
             "variants": [
-              {"id": "standard", "price": 200, "portion": "150 г"}
+              {"id": "standard", "price": 220, "portion": "150 г"}
             ]
           },
           {
@@ -153,6 +153,30 @@ const provenceCatalog = [
             "description": "Рис, огурец, авокадо, чука, креветка, соус унаги, ореховый соус, кунжут, лист нори",
             "variants": [
               {"id": "standard", "price": 470, "portion": "350 г"}
+            ]
+          },
+          {
+            "id": "forest-glade-salad",
+            "name": "Салат «Лесная полянка»",
+            "description": "Картофель, курица, морковь, огурец маринованный, яйцо, майонез, опята, зелень",
+            "variants": [
+              {"id": "standard", "price": 250, "portion": "150 г"}
+            ]
+          },
+          {
+            "id": "meat-salad",
+            "name": "Салат мясной",
+            "description": "Картофель, свинина, морковь, огурец свежий, горошек, майонез, зелень",
+            "variants": [
+              {"id": "standard", "price": 200, "portion": "150 г"}
+            ]
+          },
+          {
+            "id": "fantasy-salad",
+            "name": "Салат «Фантазия»",
+            "description": "Морковь, сыр, фасоль, чеснок, майонез, сухарики",
+            "variants": [
+              {"id": "standard", "price": 180, "portion": "150 г"}
             ]
           }
         ]
@@ -198,6 +222,14 @@ const provenceCatalog = [
             "id": "fried-fish",
             "name": "Рыба жареная",
             "description": "Треска, специи",
+            "variants": [
+              {"id": "standard", "price": 220, "portion": "100 г"}
+            ]
+          },
+          {
+            "id": "homestyle-fish",
+            "name": "Рыба по-домашнему",
+            "description": "Треска, лук, морковь, помидор, сыр, майонез",
             "variants": [
               {"id": "standard", "price": 220, "portion": "100 г"}
             ]
@@ -472,7 +504,7 @@ const provenceCatalog = [
             "name": "Мега фри",
             "description": "Бифштекс на гриле, картофель фри, маринованный огурец, помидор, салат «айсберг», сыр чеддер, кисло-сладкий соус, томатный соус, сырный соус",
             "variants": [
-              {"id": "standard", "price": 319, "portion": "1 шт."}
+              {"id": "standard", "price": 469, "portion": "1 шт."}
             ]
           },
           {
@@ -567,7 +599,7 @@ const provenceCatalog = [
             "name": "Деревенская",
             "description": "Тесто, соус, сыр, салями, огурец, ветчина, помидоры",
             "variants": [
-              {"id": "standard", "price": 650, "portion": "600 г"}
+              {"id": "standard", "price": 700, "portion": "600 г"}
             ]
           },
           {
@@ -1139,7 +1171,7 @@ const provenceCatalog = [
       },
       {
         "id": "starters",
-        "title": "Горячие закуски",
+        "title": "Горячие блюда",
         "dishes": [
           {
             "id": "baked-mussels",
@@ -1155,6 +1187,14 @@ const provenceCatalog = [
             "description": "Кисло-сладкий соус",
             "variants": [
               {"id": "standard", "price": 490, "portion": "5 шт."}
+            ]
+          },
+          {
+            "id": "tom-yum",
+            "name": "Том-ям",
+            "description": "Паста том-ям, мисо-паста, грибы шиитаке, креветка, курица, кольца кальмара, сливки, специи хандаши, кунжут, помидоры черри",
+            "variants": [
+              {"id": "standard", "price": 500, "portion": "300 г"}
             ]
           }
         ]
