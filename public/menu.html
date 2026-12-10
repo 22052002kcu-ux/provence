@@ -17,10 +17,10 @@
 <body>
   <header class="topbar">
     <div class="container topbar-inner">
-      <a class="wordmark" href="index.html">Прованс</a>
+      <a class="wordmark" href="index.html" target="_blank" rel="noopener" aria-label="Прованс — на главную">Прованс</a>
       <nav class="menu-switch" aria-label="Меню ресторана">
-        <a href="menu.html" data-menu-link="main">Основное</a>
-        <a href="menu.html?menu=sushi" data-menu-link="sushi">Суши</a>
+        <a href="menu.html" target="_blank" rel="noopener" data-menu-link="main">Основное</a>
+        <a href="menu.html?menu=sushi" target="_blank" rel="noopener" data-menu-link="sushi">Суши</a>
       </nav>
     </div>
   </header>
@@ -28,7 +28,7 @@
   <main class="container" id="menu-start">
     <header class="hero">
       <h1 id="menu-title">Основное меню</h1>
-      <a class="pdf-link" id="menu-pdf" href="menus/main.pdf">Меню в PDF <span aria-hidden="true">↗</span></a>
+      <a class="pdf-link" id="menu-pdf" href="menus/main.pdf" target="_blank" rel="noopener">Меню в PDF <span aria-hidden="true">↗</span></a>
     </header>
 
     <div class="menu-search" id="menu-search" hidden>
@@ -40,7 +40,7 @@
     <p id="search-empty" class="search-empty" role="status" hidden>По этому запросу блюд нет.</p>
     <noscript>
       <p>Откройте меню в PDF.</p>
-      <a href="menus/main.pdf">Основное меню</a> · <a href="menus/sushi.pdf">Суши</a>
+      <a href="menus/main.pdf" target="_blank" rel="noopener">Основное меню</a> · <a href="menus/sushi.pdf" target="_blank" rel="noopener">Суши</a>
     </noscript>
     <div id="menu-sections"></div>
   </main>
