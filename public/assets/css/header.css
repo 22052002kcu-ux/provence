@@ -1,0 +1,60 @@
+.shell {
+  max-inline-size: 72rem;
+  margin-inline: auto;
+  padding-inline: clamp(0.875rem, 4vw, 2rem);
+}
+
+.site-header {
+  position: sticky;
+  inset-block-start: 0;
+  z-index: 1;
+  border-block-end: 1px solid var(--line);
+  background: var(--paper);
+}
+
+.header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.35rem;
+  min-block-size: 4.25rem;
+}
+
+.wordmark {
+  display: inline-flex;
+  align-items: center;
+  min-block-size: 2.75rem;
+  font: 1.32rem/1.1 var(--script);
+  text-decoration: none;
+}
+
+.site-nav {
+  display: flex;
+  align-items: center;
+  gap: clamp(0.1rem, 1vw, 0.6rem);
+}
+
+.site-nav a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-block-size: 2.75rem;
+  padding-inline: clamp(0.34rem, 1.6vw, 0.95rem);
+  border-radius: 100vmax;
+  color: var(--muted);
+  font-size: clamp(0.8125rem, 2.7vw, 0.975rem);
+  font-weight: 650;
+  white-space: nowrap;
+  text-decoration: none;
+}
+
+.site-nav a[aria-current="page"], .site-nav a:hover {
+  color: var(--accent);
+  background: var(--accent-soft, var(--lavender));
+}
+
+.site-nav .menu-link { color: var(--accent); }
+
+@media (min-width: 39rem) {
+  .wordmark { font-size: 1.7rem; }
+}
