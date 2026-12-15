@@ -52,5 +52,17 @@
     </noscript>
     <div id="menu-sections"></div>
   </main>
+
+  <dialog class="dish-photo-dialog" id="dish-photo-dialog" aria-labelledby="dish-photo-title">
+    <header class="dish-photo-header">
+      <h2 id="dish-photo-title"></h2>
+      <form method="dialog">
+        <button type="submit" class="dish-photo-close" autofocus aria-label="Закрыть фото">
+          <span aria-hidden="true">×</span>
+        </button>
+      </form>
+    </header>
+    <div id="dish-photo-content"></div>
+  </dialog>
 </body>
 </html>

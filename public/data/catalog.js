@@ -1,3 +1,8 @@
+const teaVariants = [
+  {"id": "800", "price": 200, "portion": "800 мл"},
+  {"id": "1200", "price": 240, "portion": "1 200 мл"}
+];
+
 const provenceCatalog = [
   {
     "id": "main",
@@ -685,57 +690,83 @@ const provenceCatalog = [
         "id": "tea",
         "title": "Чайная карта",
         "note": "Готовятся по заказу. Уточняйте по наличию у администратора.",
-        "dishes": [
+        "collections": [
           {
-            "id": "sweet-raspberry",
-            "name": "Сладкая малина",
-            "description": "Малина, апельсин, лимон, мята, чай, сахар",
-            "variants": [
-              {"id": "800", "price": 200, "portion": "800 мл"},
-              {"id": "1200", "price": 240, "portion": "1 200 мл"}
+            "id": "winter-tea",
+            "title": "Зимняя коллекция",
+            "compact": true,
+            "dishes": [
+              {
+                "id": "citrus-detox",
+                "name": "Цитрусовый детокс",
+                "description": "Апельсин, лимон, мандарин, имбирь, мёд, чай",
+                "photo": "assets/images/menu/main/tea/winter/citrus-detox/photo",
+                "variants": teaVariants
+              },
+              {
+                "id": "lingonberry",
+                "name": "Брусничный щербет",
+                "description": "Чабрец, мята, лимон, яблоко, брусника, мёд, чай",
+                "photo": "assets/images/menu/main/tea/winter/lingonberry-sherbet/photo",
+                "variants": teaVariants
+              },
+              {
+                "id": "red-berry",
+                "name": "Красная ягодка",
+                "description": "Смородина, клубника, лимон, каркаде, сахар",
+                "photo": "assets/images/menu/main/tea/winter/red-berry/photo",
+                "mirrorPhoto": true,
+                "variants": teaVariants
+              },
+              {
+                "id": "pine-sea-buckthorn",
+                "name": "Хвойная облепиха",
+                "description": "Облепиха, хвоя, мята, апельсин, корица, чай, мёд",
+                "photo": "assets/images/menu/main/tea/winter/pine-sea-buckthorn/photo",
+                "variants": teaVariants
+              },
+              {
+                "id": "spiced-pear",
+                "name": "Пряная груша",
+                "description": "Груша, бадьян, корица, гвоздика, ваниль, сахар, чай",
+                "photo": "assets/images/menu/main/tea/winter/spiced-pear/photo",
+                "variants": teaVariants
+              }
             ]
           },
           {
-            "id": "lingonberry",
-            "name": "Брусничный щербет",
-            "description": "Чабрец, мята, лимон, яблоко, брусника, мёд, чай",
-            "variants": [
-              {"id": "800", "price": 200, "portion": "800 мл"},
-              {"id": "1200", "price": 240, "portion": "1 200 мл"}
-            ]
-          },
-          {
-            "id": "cherry",
-            "name": "Вишнёвый десерт",
-            "description": "Вишня, яблоко, корица, миндаль, чёрный чай, мёд",
-            "variants": [
-              {"id": "800", "price": 200, "portion": "800 мл"},
-              {"id": "1200", "price": 240, "portion": "1 200 мл"}
-            ]
-          },
-          {
-            "id": "blueberry-lavender",
-            "name": "Черничная лаванда",
-            "description": "Черника, яблоко, лимон, лаванда, зелёный чай, мёд",
-            "variants": [
-              {"id": "800", "price": 200, "portion": "800 мл"},
-              {"id": "1200", "price": 240, "portion": "1 200 мл"}
-            ]
-          },
-          {
-            "id": "pear-punch",
-            "name": "Грушевый пунш",
-            "description": "Груша, бадьян, лимон, чай",
-            "variants": [
-              {"id": "800", "price": 200, "portion": "800 мл"},
-              {"id": "1200", "price": 240, "portion": "1 200 мл"}
-            ]
-          },
-          {
-            "id": "tea-bag",
-            "name": "Чай пакетированный",
-            "variants": [
-              {"id": "standard", "price": 50, "portion": "1 шт."}
+            "id": "main-tea",
+            "title": "Основная коллекция",
+            "dishes": [
+              {
+                "id": "sweet-raspberry",
+                "name": "Сладкая малина",
+                "description": "Малина, апельсин, лимон, мята, чай, сахар",
+                "variants": teaVariants
+              },
+              {
+                "id": "cherry",
+                "name": "Вишнёвый десерт",
+                "description": "Вишня, яблоко, корица, миндаль, чёрный чай, мёд",
+                "variants": teaVariants
+              },
+              {
+                "id": "blueberry-lavender",
+                "name": "Черничная лаванда",
+                "description": "Черника, яблоко, лимон, лаванда, зелёный чай, мёд",
+                "variants": teaVariants
+              },
+              {
+                "id": "pear-punch",
+                "name": "Грушевый пунш",
+                "description": "Груша, бадьян, лимон, чай",
+                "variants": teaVariants
+              },
+              {
+                "id": "tea-bag",
+                "name": "Чай пакетированный",
+                "variants": teaVariants
+              }
             ]
           }
         ]
@@ -894,9 +925,9 @@ const provenceCatalog = [
           {
             "id": "party-set",
             "name": "Пати сет",
-            "description": "«Сяке маки», «Эби маки» заречный, Калифорния лосось, ролл креветка с лососем, «Цезарь» ролл, ролл «Медийный», гункан с имитацией краба",
+            "description": "Запечённые «Сяке маки» и «Эби маки», Калифорния лосось, ролл креветка с лососем, «Цезарь» ролл, ролл «Медийный», гункан с имитацией краба",
             "variants": [
-              {"id": "standard", "price": 2800, "portion": "32 шт."}
+              {"id": "standard", "price": 2800, "portion": "52 шт."}
             ]
           },
           {
@@ -914,9 +945,19 @@ const provenceCatalog = [
         "title": "Запечённые",
         "dishes": [
           {
+            "id": "bonito",
+            "name": "Бонито",
+            "description": "Запечённый ролл в стружке тунца. Заказ по телефону с доставкой или самовывозом.",
+            "photo": "assets/images/menu/sushi/baked/bonito/photo",
+            "variants": [
+              {"id": "standard", "label": "С курицей, лососем или крабом", "price": 490}
+            ]
+          },
+          {
             "id": "baked-salmon",
             "name": "Запечённый с лососем",
             "description": "Сливочный сыр, огурец, лосось, соус для запекания, унаги, кунжут, нори",
+            "photo": "assets/images/menu/sushi/baked/baked-salmon-crab/photo",
             "variants": [
               {"id": "standard", "price": 420}
             ]
@@ -925,6 +966,7 @@ const provenceCatalog = [
             "id": "baked-crab",
             "name": "Запечённый с крабом",
             "description": "Сливочный сыр, огурец, имитация краба, соус для запекания, унаги, кунжут, нори",
+            "photo": "assets/images/menu/sushi/baked/baked-salmon-crab/photo",
             "variants": [
               {"id": "standard", "price": 440}
             ]
@@ -949,6 +991,7 @@ const provenceCatalog = [
             "id": "baked-cheese",
             "name": "Запечённый сырный",
             "description": "Сыр плавленый, салат айсберг, курица, нори, сырный соус, унаги, кунжут",
+            "photo": "assets/images/menu/sushi/baked/baked-cheese/photo",
             "variants": [
               {"id": "standard", "price": 390}
             ]
@@ -981,6 +1024,7 @@ const provenceCatalog = [
             "id": "fusion",
             "name": "Фьюжн",
             "description": "Сливочный сыр, огурец, нори, соус для запекания, унаги, кунжут, креветка, окунь, тунец",
+            "photo": "assets/images/menu/sushi/baked/fusion/photo",
             "variants": [
               {"id": "standard", "price": 490}
             ]
@@ -997,6 +1041,7 @@ const provenceCatalog = [
             "id": "baked-provence",
             "name": "Запечённый Прованс",
             "description": "Сливочный сыр, огурец, нори, курица, угорь, соус для запекания, унаги, кунжут",
+            "photo": "assets/images/menu/sushi/baked/baked-provence/photo",
             "variants": [
               {"id": "standard", "price": 480}
             ]
@@ -1075,6 +1120,7 @@ const provenceCatalog = [
             "id": "california-salmon",
             "name": "Калифорния с лососем",
             "description": "Лосось, огурец, масаго, японский майонез, нори",
+            "photo": "assets/images/menu/sushi/cold/california-salmon/photo",
             "variants": [
               {"id": "standard", "price": 540}
             ]
@@ -1145,6 +1191,7 @@ const provenceCatalog = [
             "id": "tempura-salmon",
             "name": "Темпура с лососем",
             "description": "Нори, лосось, сливочный сыр, панировка, унаги, кунжут",
+            "photo": "assets/images/menu/sushi/warm/tempura-salmon/photo",
             "variants": [
               {"id": "standard", "price": 480}
             ]
@@ -1153,6 +1200,7 @@ const provenceCatalog = [
             "id": "tempura-crab",
             "name": "Темпура с крабом",
             "description": "Нори, имитация краба, сливочный сыр, панировка, унаги, кунжут",
+            "photo": "assets/images/menu/sushi/warm/tempura-crab/photo",
             "variants": [
               {"id": "standard", "price": 470}
             ]
