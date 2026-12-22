@@ -347,7 +347,19 @@ main { padding-block-end: 3rem; }
   cursor: pointer;
 }
 
-.dish-photo-large { border-radius: 0.45rem; }
+.dish-photo-large {
+  max-inline-size: calc(90vh - 7rem);
+  max-inline-size: calc(90dvh - 7rem);
+  margin-inline: auto;
+  border-radius: 0.45rem;
+}
+
+.dish-photo-note {
+  margin: 0.5rem 0 0;
+  color: #a64f52;
+  font: 400 0.75rem/1.35 system-ui, sans-serif;
+  text-align: center;
+}
 
 .back-to-menu {
   display: inline-flex;

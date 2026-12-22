@@ -870,6 +870,7 @@ const provenceCatalog = [
             "id": "x2",
             "name": "Сет Х2",
             "description": "Ролл «Филадельфия», ролл запечённый «Сяке маки», ролл запечённый «Эби маки», ролл сырные мидии",
+            "photo": "assets/images/menu/sushi/sets/x2/photo",
             "variants": [
               {"id": "standard", "price": 1500, "portion": "32 шт."}
             ]
@@ -886,6 +887,7 @@ const provenceCatalog = [
             "id": "japanese-chic",
             "name": "Японский шик",
             "description": "Ролл «Филадельфия», ролл лосось терияки, ролл запечённый с креветкой, ½ «Каппа маки», ½ «Каппа маки» запечённый, ½ «Сяке маки», ½ «Сяке маки» запечённые",
+            "photo": "assets/images/menu/sushi/sets/japanese-chic/photo",
             "variants": [
               {"id": "standard", "price": 1600, "portion": "40 шт."}
             ]
@@ -983,6 +985,7 @@ const provenceCatalog = [
             "id": "mussels-roll",
             "name": "Медийный",
             "description": "Сливочный сыр, огурец, мидии, соус для запекания, унаги, кунжут, нори",
+            "photo": "assets/images/menu/sushi/baked/mussels-roll/photo",
             "variants": [
               {"id": "standard", "price": 480}
             ]
@@ -1016,6 +1019,7 @@ const provenceCatalog = [
             "id": "baked-philadelphia",
             "name": "Запечённая Филадельфия",
             "description": "Сливочный сыр, огурец, нори, лосось, соус для запекания, унаги, кунжут",
+            "photo": "assets/images/menu/sushi/baked/baked-philadelphia/photo",
             "variants": [
               {"id": "standard", "price": 520}
             ]
@@ -1050,6 +1054,7 @@ const provenceCatalog = [
             "id": "crispy-shrimp",
             "name": "Хрустящая креветка",
             "description": "Салат айсберг, креветка панко, масаго, нори, соус для запекания, унаги",
+            "photo": "assets/images/menu/sushi/baked/crispy-shrimp/photo",
             "variants": [
               {"id": "standard", "price": 550}
             ]
@@ -1064,6 +1069,7 @@ const provenceCatalog = [
             "id": "fresh-roll",
             "name": "Фреш ролл",
             "description": "Огурец, лосось, креветка, сливочный сыр, нори",
+            "photo": "assets/images/menu/sushi/cold/fresh-roll/photo",
             "variants": [
               {"id": "standard", "price": 480}
             ]
@@ -1072,6 +1078,7 @@ const provenceCatalog = [
             "id": "philadelphia-deluxe",
             "name": "Филадельфия люкс",
             "description": "Сливочный сыр, нори, огурец, имитация икры, лосось",
+            "photo": "assets/images/menu/sushi/cold/philadelphia-deluxe/photo",
             "variants": [
               {"id": "standard", "price": 540}
             ]
@@ -1088,6 +1095,7 @@ const provenceCatalog = [
             "id": "double-salmon",
             "name": "Филадельфия «Двойной лосось»",
             "description": "Сливочный сыр, нори, огурец, лосось",
+            "photo": "assets/images/menu/sushi/cold/double-salmon/photo",
             "variants": [
               {"id": "standard", "price": 650}
             ]
@@ -1096,6 +1104,7 @@ const provenceCatalog = [
             "id": "philadelphia",
             "name": "Филадельфия",
             "description": "Сливочный сыр, огурец, лосось, нори",
+            "photo": "assets/images/menu/sushi/cold/philadelphia/photo",
             "variants": [
               {"id": "standard", "price": 500}
             ]
@@ -1145,6 +1154,7 @@ const provenceCatalog = [
             "id": "smak",
             "name": "Смак",
             "description": "Сливочный сыр, огурец, курица, нори, соус терияки",
+            "photo": "assets/images/menu/sushi/cold/smak/photo",
             "variants": [
               {"id": "standard", "price": 420}
             ]
@@ -1153,6 +1163,7 @@ const provenceCatalog = [
             "id": "salmon-teriyaki",
             "name": "Лосось терияки",
             "description": "Сливочный сыр, терияки, лосось, огурец, помидор, масаго, нори",
+            "photo": "assets/images/menu/sushi/cold/salmon-teriyaki/photo",
             "variants": [
               {"id": "standard", "price": 390}
             ]
@@ -1161,6 +1172,7 @@ const provenceCatalog = [
             "id": "yami",
             "name": "Ями",
             "description": "Сливочный сыр, лосось, нори, пекинская капуста, масаго, соус терияки",
+            "photo": "assets/images/menu/sushi/cold/yami/photo",
             "variants": [
               {"id": "standard", "price": 480}
             ]
@@ -1175,6 +1187,7 @@ const provenceCatalog = [
             "id": "tempura-chicken",
             "name": "Темпура с курочкой",
             "description": "Нори, курица, сливочный сыр, панировка, унаги, кунжут",
+            "photo": "assets/images/menu/sushi/warm/tempura-chicken/photo",
             "variants": [
               {"id": "standard", "price": 450}
             ]
@@ -1183,6 +1196,7 @@ const provenceCatalog = [
             "id": "tempura-shrimp",
             "name": "Темпура с креветкой",
             "description": "Нори, креветка, сливочный сыр, панировка, унаги, кунжут",
+            "photo": "assets/images/menu/sushi/warm/tempura-shrimp/photo",
             "variants": [
               {"id": "standard", "price": 490}
             ]
